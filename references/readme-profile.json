@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 244｜Pen-Lift Notebook: redraws the subject of a photo small, as if a skilled illustrator doodled a favourite character in a private notebook — only silhouette, personality and attitude, in bold but broken ink outlines left open at the edges, a few thin washes of two to four watercolours taken from the photo, dry-brush and faint water marks, and mostly untouched white paper, with small light text such as a title, number or note in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-244 or asks for a loose, unfinished ink-and-watercolour notebook sketch with lots of white space from a photo.",
-  "short_description": "停笔笔记：把照片收成私人笔记本里随手的一笔，小主体、断续墨线、薄水彩、大量白纸",
+  "short_description": "飘散的细墨线·水彩晕染·手写信笺：把照片收成私人笔记本里随手的一笔，小主体、断续墨线、薄水彩、大量白纸",
   "zh-CN": {
-    "name": "停笔笔记",
+    "name": "飘散的细墨线·水彩晕染·手写信笺",
+    "old_name": "停笔笔记",
+    "open": "像画师在棉纸上随手勾的半幅画：细笔先定住眉眼或骨架，往外走线条散着收手，淡彩也只点到为止。",
+    "points": [
+      {
+        "title": "一团淡蓝托出白墙棱角",
+        "text": "白色大楼那张，原图是满屏蓝天衬着白楼。成品画在白纸上，主楼墙面留着原纸白，只在楼顶和右后方晕开一团淡蓝水彩，靠它一托，屋顶棱角就立了出来，不会跟白纸糊成一片。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "黑卫衣拆成了几片墨",
+        "text": "土墙前的少年那张，原图厚实的黑卫衣占满底边，整个人压得发沉。成品把胸口空成白纸，只留两肩和右下几片浓墨，同样皱着眉，整张画却松了下来，不再像硬照那样绷着。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "核心就四个字，「敢于停笔」：中心画实，外围断线不封口，上色涂到半路就收手。挪去画科幻机甲也一样，哪怕换成硬朗的马克笔，只画细头盔、肩膀留断线和半截色块，照样透气。",
+    "trick_prompt": "钢笔淡彩，只画实视觉中心，外围轮廓线断开不闭合；从原图取两三种柔和色局部晕染，色块不铺满，边缘自然融进白纸，带轻微纸纹。",
+    "when": "笑着看镜头的猫狗大头照、枝头歇脚的小鸟，或阳光斜照的建筑一角。",
     "tagline": "把照片收成私人笔记本里随手的一笔：小小的主体、断续墨线、几处薄水彩。",
     "look": "主体被画得很小，像插画师在自己的笔记本里随手画一个偏爱的角色：只抓剪影、性格和神态，用大胆但断开的墨线勾出来，边缘可以不闭合，有的地方干脆没画完。颜色从照片里取两到四种，用薄薄的水彩点在几处，不铺满。画面大部分是没碰过的白纸，带一点纸纹、干刷痕和淡淡水痕。文字小而轻，可以是一个标题、编号或一句注释，落在留白的边角。",
     "traits": ["断续墨线", "薄水彩", "大量白纸", "小尺度", "俏皮克制", "私人笔记"],
