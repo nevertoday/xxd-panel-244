@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 244"
   short_description: "飘散的细墨线·水彩晕染·手写信笺：把照片收成私人笔记本里随手的一笔，小主体、断续墨线、薄水彩、大量白纸"
-  default_prompt: "Use $xxd-panel-244 to turn my photo into Pen-Lift Notebook artwork."
+  default_prompt: "Use $xxd-panel-244 to turn my photo into Drifting Ink Lines artwork."

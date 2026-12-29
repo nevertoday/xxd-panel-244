@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 244｜Pen-Lift Notebook: redraws the subject of a photo small, as if a skilled illustrator doodled a favourite character in a private notebook — only silhouette, personality and attitude, in bold but broken ink outlines left open at the edges, a few thin washes of two to four watercolours taken from the photo, dry-brush and faint water marks, and mostly untouched white paper, with small light text such as a title, number or note in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-244 or asks for a loose, unfinished ink-and-watercolour notebook sketch with lots of white space from a photo.",
+  "skill_description": "XXD Panel 244｜Drifting Ink Lines · Watercolour Bleeds · Handwritten Letter: redraws the subject of a photo small, as if a skilled illustrator doodled a favourite character in a private notebook — only silhouette, personality and attitude, in bold but broken ink outlines left open at the edges, a few thin washes of two to four watercolours taken from the photo, dry-brush and faint water marks, and mostly untouched white paper, with small light text such as a title, number or note in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-244 or asks for a loose, unfinished ink-and-watercolour notebook sketch with lots of white space from a photo. Formerly Pen-Lift Notebook.",
   "short_description": "飘散的细墨线·水彩晕染·手写信笺：把照片收成私人笔记本里随手的一笔，小主体、断续墨线、薄水彩、大量白纸",
   "zh-CN": {
     "name": "飘散的细墨线·水彩晕染·手写信笺",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Pen-Lift Notebook",
+    "name": "Drifting Ink Lines · Watercolour Bleeds · Handwritten Letter",
+    "old_name": "Pen-Lift Notebook",
+    "open": "It's like a half-finished sketch dashed off on cotton paper: fine lines first pin down the eyes or the underlying form, then trail away; the colour stays light and sparse.",
+    "points": [
+      {
+        "title": "A pale blue wash lifts the white edges",
+        "text": "In the white building image, the original photo has blue sky filling the frame behind the building. The finished image is drawn on white paper, leaving the main walls the colour of the paper and adding a pale blue watercolour wash above the roof and behind it on the right. That soft patch lifts the roof's sharp edges clear of the page, so they don't blur into the white paper.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "The black sweatshirt breaks into ink",
+        "text": "In the image of the person in front of the earthen wall, the original photo has a thick black sweatshirt that fills the bottom edge and makes the figure feel heavy. In the finished image, the chest is left as white paper, with only the shoulders and a few dark ink marks at the lower right. The brows are still furrowed, but the whole drawing feels looser, less stiff than a posed portrait.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "The trick is knowing when to stop: draw the centre clearly, leave gaps in the outer lines, and stop colouring before the shapes are filled. It works on sci-fi mecha too. Even with a bold marker, draw only a delicate helmet, leave broken lines at the shoulders, and use half-filled colour shapes; the drawing still has room to breathe.",
+    "trick_prompt": "Pen and wash, draw only the visual centre clearly, leave the outer contour lines broken and open; pick two or three soft colours from the original photo for local washes, leaving the colour shapes partly unfilled, with their edges blending naturally into the white paper and a slight paper texture.",
+    "when": "For close-up portraits of cats or dogs smiling at the camera, a small bird resting on a branch, or a corner of a building in slanting sunlight.",
     "tagline": "Turns your photo into a quick notebook sketch: a small subject, broken ink, a few thin watercolour washes.",
     "look": "The subject is drawn small, the way an illustrator might doodle a favourite character in their own notebook: only the silhouette, personality and attitude, caught in bold but broken ink outlines whose edges may stay open, with some parts simply left unfinished. Two to four colours from the photo go on as thin watercolour in a few places, never filling the shapes. Most of the image is untouched white paper with a little texture, dry-brush strokes and faint water marks. Text is small and light, a title, number or short note sitting in a corner of the white space.",
     "traits": ["Broken ink line", "Thin watercolour", "Lots of white paper", "Small scale", "Playful restraint", "Private notebook"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "筆を止めたノート",
-    "tagline": "写真を、個人のノートにさっと描いた一筆にします。小さな主役、途切れる墨線、薄い水彩が少し。",
+    "name": "散る細い墨線・水彩のにじみ・手書きの便箋",
+    "old_name": "筆を止めたノート",
+    "open": "画家がコットン紙にさらりと描いた、半分だけの絵のようです。細い線で目鼻や骨格を決め、外へ向かう線はふっと途切れ、淡い色もほんの少し添えるだけです。",
+    "points": [
+      {
+        "title": "淡い青が白壁の角を引き立てる",
+        "text": "白いビルの絵です。元の写真では、画面いっぱいの青空が白いビルを引き立てています。完成した絵は白い紙に描かれ、建物の壁は紙の白を残し、屋上と右奥にだけ淡い青の水彩がにじんでいます。その青が背景になることで、屋上の角がすっと際立ち、白い紙に溶け込まずに見えます。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "黒いスウェットが数片の墨に",
+        "text": "土壁の前にいる人の絵です。元の写真では、厚手の黒いスウェットが画面の下辺を埋め、人物全体が重たく見えます。完成した絵は胸元を白い紙のまま残し、両肩と右下に濃い墨を数片だけ残しています。同じように眉を寄せていますが、絵全体はふっと軽くなり、硬いポートレートのような緊張感がほどけています。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "コツは「思い切って筆を止める」ことです。中心はしっかり描き、外側の線は途切れさせて閉じず、色も途中まで塗ったところで止めます。SFメカにも応用できます。マーカーの力強い線に変えても、ヘルメットは細かく描き、肩の線を途切れさせて色を半分だけ置けば、同じように風通しよく仕上がります。",
+    "trick_prompt": "ペンと淡彩で、画面の中心だけをしっかり描き、外側の輪郭線は途切れさせて閉じない。元の写真から柔らかな色を2、3色選んで部分的ににじませる。色面は塗りつぶさず、縁は白い紙に自然になじませ、紙の質感をわずかに残す。",
+    "when": "カメラに笑いかける猫や犬の顔のアップ、枝にちょこんと止まる小鳥、斜めから日が差す建物の一角に。",
+    "tagline": "写真を、個人的なノートにさっと描いた一筆のようにまとめます。小さなモチーフ、途切れ途切れの墨線、薄い水彩を少し。",
     "look": "主役は小さく描かれ、イラストレーターが自分のノートにお気に入りのキャラクターをさっと描いたような姿になります。シルエットと性格、表情だけをとらえ、大胆だけれど途切れる墨線で描きます。輪郭は閉じなくてもよく、描きかけのまま残る部分もあります。色は写真から二〜四色を選び、薄い水彩で数か所に置くだけで塗りつぶしません。画面の大半は手つかずの白い紙で、紙の目やドライブラシ、うっすらとした水の跡が残ります。文字は小さく軽く、タイトル、番号、短い注記を余白の隅に置きます。",
-    "traits": ["途切れる墨線", "薄い水彩", "たっぷりの白い紙", "小さなスケール", "遊び心と抑制", "個人のノート"],
+    "traits": ["途切れ途切れの墨線", "薄い水彩", "たっぷり残した白い紙", "小さなスケール", "遊び心のある控えめさ", "個人的なノート"],
     "good": [
       "性格や表情のある一つの主役：あくびをする猫、振り返る人、立っている鳥",
       "形のわかりやすい小さな建物や道具：灯台、急須、古い自転車",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "멈춘 펜 노트",
-    "tagline": "사진을 개인 노트에 무심히 그은 한 획으로 바꿉니다. 작은 주인공, 끊기는 먹선, 얇은 수채 몇 군데.",
+    "name": "흩어지는 가는 먹선 · 수채 번짐 · 손글씨 편지지",
+    "old_name": "멈춘 펜 노트",
+    "open": "화가가 코튼지에 반쯤 그어 둔 그림 같아요. 가는 선으로 눈매나 뼈대를 먼저 잡고, 바깥으로 갈수록 선이 흩어지듯 끝나요. 옅은 색도 꼭 필요한 곳에만 살짝 얹어요.",
+    "points": [
+      {
+        "title": "옅은 푸른빛이 흰 벽의 모서리를 살려요",
+        "text": "흰 건물 그림의 원본 사진에는 푸른 하늘이 화면 가득 펼쳐져 흰 건물을 받쳐 줘요. 완성된 그림은 흰 종이에 그렸고, 큰 건물 벽은 종이의 흰색으로 남겨 뒀어요. 지붕과 오른쪽 뒤편에만 옅은 푸른 수채 물감이 한 덩이 번져 있어요. 그 색이 받쳐 주니 지붕 모서리가 또렷이 살아나고, 흰 종이와 한데 뭉개져 보이지 않아요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "검은 맨투맨을 몇 조각의 먹으로 풀었어요",
+        "text": "황토빛 벽 앞의 사람 그림은 원본 사진에서 도톰한 검은 맨투맨이 아래쪽을 가득 채워 사람 전체가 묵직해 보여요. 완성된 그림은 가슴 부분을 흰 종이로 비워 두고, 양어깨와 오른쪽 아래에만 짙은 먹색을 몇 조각 남겼어요. 여전히 눈썹을 찌푸린 표정인데도 그림 전체는 한결 여유로워져, 딱딱한 인물 사진처럼 긴장돼 보이지 않아요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "핵심은 '과감히 멈추기'예요. 중심은 꽉 채워 그리고, 바깥 윤곽선은 끊어 둔 채 닫지 않아요. 채색도 중간까지만 하고 멈춰요. 이 방법은 SF 메카를 그릴 때도 통하죠. 단단한 마커로 바꿔도 헬멧만 섬세하게 그리고, 어깨 선은 끊고 색면은 반만 남기면 그림에 숨통이 트여요.",
+    "trick_prompt": "펜과 담채, 시각적 중심만 꽉 채워 그리고 바깥 윤곽선은 끊어 닫지 않기; 원본 사진에서 부드러운 색 두세 가지를 골라 부분적으로 번지게 하고, 색면은 가득 채우지 않으며 가장자리는 흰 종이에 자연스럽게 스며들게, 은은한 종이 결.",
+    "when": "웃으며 카메라를 보는 고양이나 개의 얼굴 사진, 나뭇가지에 잠시 앉은 작은 새, 햇살이 비스듬히 드는 건물 한쪽을 그릴 때 잘 어울려요.",
+    "tagline": "사진을 개인 노트에 무심코 그은 한 획처럼 담아요. 작은 대상, 끊긴 먹선, 옅게 번진 수채화 몇 군데.",
     "look": "주인공은 작게, 일러스트레이터가 자기 노트에 좋아하는 캐릭터를 쓱 그린 듯이 그려집니다. 실루엣과 성격, 표정만 잡아 대담하지만 끊어지는 먹선으로 그리고, 윤곽은 닫히지 않아도 되며 어떤 부분은 아예 그리다 만 채 남습니다. 색은 사진에서 두세 가지, 많으면 네 가지를 골라 얇은 수채로 몇 군데만 얹고 채우지 않습니다. 화면 대부분은 손대지 않은 흰 종이로, 종이 결과 마른 붓 자국, 옅은 물 자국이 조금 남습니다. 글씨는 작고 가볍게, 제목이나 번호, 짧은 메모가 여백 구석에 놓입니다.",
-    "traits": ["끊기는 먹선", "얇은 수채", "넓은 흰 종이", "작은 크기", "장난기와 절제", "개인 노트"],
+    "traits": ["끊긴 먹선", "옅게 번진 수채화", "넉넉한 여백", "작은 대상", "익살스러운 절제", "개인 노트"],
     "good": [
       "성격이나 표정이 있는 주인공 하나: 하품하는 고양이, 뒤돌아보는 사람, 서 있는 새",
       "모양이 잘 알아보이는 작은 건물이나 물건: 등대, 찻주전자, 낡은 자전거",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "دفتر القلم المتوقف",
-    "tagline": "يحوّل صورتك إلى خطّ سريع في دفتر خاص: عنصر صغير وحبر متقطع ولمسات قليلة من ألوان مائية رقيقة.",
+    "name": "خطوط حبر رفيعة متناثرة · انتشار ألوان مائية · رسالة بخط اليد",
+    "old_name": "دفتر القلم المتوقف",
+    "open": "كأن رساماً خطّ نصف صورة على ورق قطني بعفوية: تثبّت الخطوط الرفيعة الحاجبين والعينين أو الهيكل أولاً، ثم تتناثر الخطوط كلما ابتعدت وتتوقف، ولا تضيف الألوان الخفيفة إلا لمسات قليلة.",
+    "points": [
+      {
+        "title": "زرقة خفيفة تبرز زوايا الجدار الأبيض",
+        "text": "في صورة المبنى الأبيض، تملأ السماء الزرقاء الصورة الأصلية وتحيط بالمبنى الأبيض. أما الرسم النهائي فعلى ورق أبيض؛ بقيت جدران المبنى الرئيسي بلون الورق، وانتشرت بقعة زرقاء فاتحة من الألوان المائية عند السطح وخلفه إلى اليمين. ترفع هذه البقعة حواف السطح فتظل واضحة على الورق الأبيض.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "الكنزة السوداء صارت بقعاً من الحبر",
+        "text": "في صورة الشخص أمام الجدار الترابي، تشغل الكنزة السوداء الكثيفة أسفل الصورة الأصلية، فتبدو الهيئة كلها ثقيلة. أما الرسم النهائي فترك الصدر بلون الورق، واكتفى ببقع من الحبر الداكن على الكتفين وببضع بقع أسفل اليمين. بقي العبوس نفسه، لكن الرسم صار أهدأ ولم يعد مشدوداً كالصورة الجامدة.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "الفكرة في عبارة قصيرة: «الجرأة على التوقف عن الرسم». ارسم المركز كاملاً، واترك خطوط المحيط منقطعة ومفتوحة، وتوقف عن التلوين قبل أن تملأ المساحة. تنجح الفكرة أيضاً مع بدلة آلية من الخيال العلمي: حتى مع قلم ماركر بخطوط حادة، ارسم الخوذة بدقة واترك خطوط الكتفين منقطعة وبقع اللون نصف مكتملة؛ هكذا يبقى الرسم خفيفاً.",
+    "trick_prompt": "حبر وألوان مائية خفيفة؛ ارسم المركز البصري كاملاً فقط، واترك خطوط محيط الشكل منقطعة وغير مغلقة؛ خذ لونين أو ثلاثة ألوان هادئة من الصورة الأصلية ووزّعها جزئياً بانتشار الألوان المائية، من دون ملء البقع اللونية، ودع حوافها تذوب طبيعياً في الورق الأبيض مع ملمس ورقي خفيف.",
+    "when": "صورة قريبة لرأس قط أو كلب ينظر إلى الكاميرا مبتسماً، أو طائر يستريح على غصن، أو زاوية من مبنى تضربها أشعة الشمس المائلة.",
+    "tagline": "يحوّل الصورة إلى رسمة سريعة في دفتر خاص: عنصر صغير، وخطوط حبر متقطعة، وبضع غسلات خفيفة من الألوان المائية.",
     "look": "يُرسم العنصر صغيراً، كما يخربش رسّام شخصيته المفضلة في دفتره الخاص: الظلّ العام والطبع والهيئة فقط، بخطوط حبر جريئة لكنها متقطعة قد تبقى أطرافها مفتوحة، وبعض الأجزاء يُترك ببساطة دون إكمال. تُؤخذ من الصورة لونان إلى أربعة ألوان وتوضع كألوان مائية رقيقة في مواضع قليلة دون ملء الأشكال. معظم الصورة ورق أبيض لم يُمسّ، فيه شيء من ملمس الورق وضربات الفرشاة الجافة وآثار ماء خفيفة. النص صغير وخفيف: عنوان أو رقم أو ملاحظة قصيرة في زاوية من الفراغ.",
-    "traits": ["حبر متقطع", "ألوان مائية رقيقة", "ورق أبيض واسع", "حجم صغير", "مرح متحفّظ", "دفتر خاص"],
+    "traits": ["خطوط حبر متقطعة", "ألوان مائية خفيفة", "مساحات واسعة من الورق الأبيض", "حجم صغير", "مرح منضبط", "دفتر خاص"],
     "good": [
       "عنصر واحد له طبع أو هيئة: قطة تتثاءب، شخص يلتفت، طائر واقف",
       "مبانٍ صغيرة أو أدوات يسهل تمييز شكلها: منارة، إبريق شاي، دراجة قديمة",

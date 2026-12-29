@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 244｜Pen-Lift Notebook
+# XXD Panel 244｜Drifting Ink Lines · Watercolour Bleeds · Handwritten Letter
 
 **Turns your photo into a quick notebook sketch: a small subject, broken ink, a few thin watercolour washes.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It's like a half-finished sketch dashed off on cotton paper: fine lines first pin down the eyes or the underlying form, then trail away; the colour stays light and sparse.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="A pale blue wash lifts the white edges"><br><strong>A pale blue wash lifts the white edges</strong><br>In the white building image, the original photo has blue sky filling the frame behind the building. The finished image is drawn on white paper, leaving the main walls the colour of the paper and adding a pale blue watercolour wash above the roof and behind it on the right. That soft patch lifts the roof's sharp edges clear of the page, so they don't blur into the white paper.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="The black sweatshirt breaks into ink"><br><strong>The black sweatshirt breaks into ink</strong><br>In the image of the person in front of the earthen wall, the original photo has a thick black sweatshirt that fills the bottom edge and makes the figure feel heavy. In the finished image, the chest is left as white paper, with only the shoulders and a few dark ink marks at the lower right. The brows are still furrowed, but the whole drawing feels looser, less stiff than a posed portrait.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The trick is knowing when to stop: draw the centre clearly, leave gaps in the outer lines, and stop colouring before the shapes are filled. It works on sci-fi mecha too. Even with a bold marker, draw only a delicate helmet, leave broken lines at the shoulders, and use half-filled colour shapes; the drawing still has room to breathe.
+
+Copy this line:
+
+> Pen and wash, draw only the visual centre clearly, leave the outer contour lines broken and open; pick two or three soft colours from the original photo for local washes, leaving the colour shapes partly unfilled, with their edges blending naturally into the white paper and a slight paper texture.
+
+**When to use it:** For close-up portraits of cats or dogs smiling at the camera, a small bird resting on a branch, or a corner of a building in slanting sunlight.
+
+**Formerly:** Pen-Lift Notebook<br>**Keywords:** Broken ink line · Thin watercolour · Lots of white paper · Small scale · Playful restraint · Private notebook
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 244 prompt.
 
-- **What it looks like:** The subject is drawn small, the way an illustrator might doodle a favourite character in their own notebook: only the silhouette, personality and attitude, caught in bold but broken ink outlines whose edges may stay open, with some parts simply left unfinished. Two to four colours from the photo go on as thin watercolour in a few places, never filling the shapes. Most of the image is untouched white paper with a little texture, dry-brush strokes and faint water marks. Text is small and light, a title, number or short note sitting in a corner of the white space.
-- **Keywords:** Broken ink line · Thin watercolour · Lots of white paper · Small scale · Playful restraint · Private notebook
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
